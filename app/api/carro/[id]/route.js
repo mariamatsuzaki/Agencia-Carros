@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
-import { CarroRepository } from '@/src/repositories/CarroRepository';
-import { CarroService } from '@/src/services/CarroService';
+import { CarroRepository } from '@/src/repository/CarroRepository';
+import { CarroService } from '@/src/service/CarroService';
 
 
 const service = new CarroService(new CarroRepository());

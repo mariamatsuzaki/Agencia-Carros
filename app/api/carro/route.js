@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { CarroRepository } from '@/src/repository/CarroRepository';
-import { CarroService } from '@/src/services/CarroService';
+import { CarroService } from '@/src/service/CarroService';
 
 const service = new CarroService(new CarroRepository());
 
@@ -9,7 +9,7 @@ export async function GET(){
         const todosCarros = await service.listar();
         return NextResponse.json(todosCarros, { status: 200});
     }catch(e){
-        return NextResponse.json({erro: e.message}, {sttatus: 500});
+        return NextResponse.json({erro: e.message}, {status: 500});
     }
 } 
 export async function POST(req){

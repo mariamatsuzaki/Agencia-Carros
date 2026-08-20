@@ -1,5 +1,5 @@
 import prisma from "@/src/lib/prisma";
-import { Carro } from "@/src/models/Carro";
+import { Carro } from "@/src/model/Carro";
 
 export class CarroRepository{
     async salvar(obj) {
